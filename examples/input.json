@@ -1,0 +1,69 @@
+{
+  "seconds": 60,
+  "events": [
+    {
+      "at": 0,
+      "type": "download"
+    },
+    {
+      "at": 1,
+      "type": "download"
+    },
+    {
+      "at": 2,
+      "type": "download"
+    },
+    {
+      "at": 3,
+      "type": "download"
+    },
+    {
+      "at": 4,
+      "type": "download"
+    },
+    {
+      "at": 5,
+      "type": "download"
+    },
+    {
+      "at": 6,
+      "type": "download"
+    },
+    {
+      "at": 7,
+      "type": "download"
+    },
+    {
+      "at": 8,
+      "type": "download"
+    },
+    {
+      "at": 9,
+      "type": "download"
+    },
+    {
+      "at": 10,
+      "type": "index"
+    },
+    {
+      "at": 11,
+      "type": "index"
+    },
+    {
+      "at": 12,
+      "type": "index"
+    },
+    {
+      "at": 13,
+      "type": "index"
+    },
+    {
+      "at": 14,
+      "type": "fail"
+    },
+    {
+      "at": 60,
+      "type": "index"
+    }
+  ]
+}
